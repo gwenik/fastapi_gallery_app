@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Картина - Галерея</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🎨 Галерея картин</h1>
+            <a href="/" class="back-link">← Назад к галерее</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div id="painting-details" class="painting-details">
+                <div class="loading">Загрузка информации о картине...</div>
+            </div>
+
+            <div class="contact-form-section" id="contact-form-section" style="display: none;">
+                <h2>Связаться с продавцом</h2>
+                <form id="contact-form" class="contact-form">
+                    <input type="hidden" id="painting-id" name="painting_id">
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Ваш email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение *</label>
+                        <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+                <div id="form-message" class="form-message"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Галерея картин. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/painting.js"></script>
+</body>
+</html>
+
